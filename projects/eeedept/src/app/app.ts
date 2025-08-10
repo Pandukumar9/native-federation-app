@@ -1,7 +1,7 @@
 import { Component, signal, Inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 // Update the import path to the correct module that exports LoggerService
-import { LoggerService } from '../../path-to-logger-service/logger.service';
+// import { LoggerService } from '../../path-to-logger-service/logger.service';
 
 @Component({
   selector: 'app-eeedept-root',
@@ -18,10 +18,10 @@ export class App {
   }
 
 count:any;
-  constructor(@Inject(LoggerService) private logger: LoggerService) {}
+  // constructor(@Inject(LoggerService) private logger: LoggerService) {}
 
     logFromEEE() {
-    this.logger.log('Hello from EEE Dept Remote!');
-    this.count = this.logger.getCount();
+    // this.logger.log('Hello from EEE Dept Remote!');
+    // this.count = this.logger.getCount();
   }
 }
