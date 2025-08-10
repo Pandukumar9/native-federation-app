@@ -1,0 +1,4 @@
+{
+	"csedept": "http://localhost:4201/remoteEntry.json",
+  "eeedept": "http://localhost:4202/remoteEntry.json"
+}
